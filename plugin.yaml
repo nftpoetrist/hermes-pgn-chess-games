@@ -1,0 +1,20 @@
+name: pgn-chess-games
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+description: Find chess games, players' scores and positions in PGN game collections, offline and read-only
+author: nftpoetrist
+license: MIT
+homepage: https://github.com/nftpoetrist/hermes-pgn-chess-games
+tags: [chess, pgn, games, fen, offline]
+requires_hermes: ">=0.23.4"
+provides_tools:
+  - pgn_search
+  - pgn_game
+config_schema:
+  paths:
+    type: list
+    default: []
+    description: >-
+      .pgn files, or folders to look for them in (subfolders included; hidden folders and symbolic links are
+      skipped).

@@ -1,0 +1,8 @@
+[project]
+name = "hermes-pgn-chess-games"
+version = "0.1.0"
+description = "Hermes Agent plugin: find chess games, players' scores and positions in PGN game collections"
+requires-python = ">=3.11"
+license = "MIT"
+# Standard library only.
+dependencies = []
